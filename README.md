@@ -176,6 +176,7 @@ growth that is not there.
 - [Reddit API](https://www.reddit.com/dev/api/) - Retail sentiment. Terms and pricing changed substantially in 2023; check current commercial terms.
 - [GDELT Project](https://www.gdeltproject.org/) - **Free.** Global news events, tone, and themes, updated every fifteen minutes. Extraordinary value for zero cost, and consistently underused.
 - [Alpha Vantage News Sentiment](https://www.alphavantage.co/documentation/) - Free tier with news sentiment attached to tickers.
+- [Agents Unite](https://github.com/rahiakil/agents-unite) - **Free.** Daily US equity news and sentiment on a public git ledger, MIT licensed, no API key. History runs from July 2022, with monthly Parquet snapshots. Backfilled rows carry a news cutoff; Google News timestamps are often date-only, which the docs flag as a point-in-time risk. [API](https://rahiakil.github.io/agents-unite/api/v1/meta.json)
 
 ---
 
