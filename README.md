@@ -119,6 +119,7 @@ mortgage originators, building materials, and regional banks.
 - [Happy Endpoint property APIs](https://happyendpoint.com/library) - Listings, agents, off-plan supply, and transaction history across the UAE, UK, Spain, Turkey, Singapore, Japan, and the US. Useful for tracking supply and asking-price momentum at community level.
 - [HM Land Registry Price Paid](https://landregistry.data.gov.uk/app/ppd/) - **Free.** Every registered residential sale in England and Wales since 1995. Complete, authoritative, point-in-time by construction.
 - [Dubai Pulse DLD transactions](https://www.dubaipulse.gov.ae/data/dld-transactions/dld_transactions-open) - **Free.** Full Dubai transaction history, one of the most transparent property markets for data.
+- [Tokyo Condo Explorer](https://github.com/japandigitalworks/tokyo-condo-explorer) - **Free sample; paid full set $9.99 one-time.** 78,601 recorded resale condominium transactions in Tokyo's 23 wards, 2021-2026 Q2, from Japan's Ministry of Land, Infrastructure, Transport and Tourism (MLIT) open data; free 1,000-record 2025 sample with analysis code, full CSV/Excel/tool in the paid version. Past transactions, not current listings; based on quarterly official releases, not a live feed.
 - [ATTOM Data](https://www.attomdata.com/) - US property, deed, mortgage, and foreclosure records.
 - [CoreLogic](https://www.corelogic.com/) - US property records, AVMs, and mortgage risk.
 - [awesome-real-estate-apis](https://github.com/happyendpointhq/awesome-real-estate-apis) - Fuller list of property data sources by country.
