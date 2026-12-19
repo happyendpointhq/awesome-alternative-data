@@ -237,6 +237,7 @@ Genuinely free. Several are better than paid equivalents.
 - [HM Land Registry Price Paid](https://landregistry.data.gov.uk/app/ppd/) - UK property transactions.
 - [Dubai Pulse](https://www.dubaipulse.gov.ae/data/dld-transactions/dld_transactions-open) - Dubai property transactions.
 - [Open Food Facts](https://world.openfoodfacts.org/data) - Product and ingredient data.
+- [Japan Green Tea Production & Trade Dataset](https://github.com/carrabre/japanese-tea-production-data) - Free (CC BY 4.0 / Japan PDL 1.0, direct CSV/JSON download, no registration). 100-year Japanese green tea production (1926–2026), prefecture tencha output (2008–2025), Kyoto first-harvest auction price ratios (1977–2025), and monthly powdered green tea exports compiled from MAFF Crop Statistics and JTEPC.
 - [OpenStreetMap](https://wiki.openstreetmap.org/wiki/Overpass_API) - Points of interest and infrastructure.
 - [World Bank Open Data](https://data.worldbank.org/) - Global development indicators.
 - [Eurostat](https://ec.europa.eu/eurostat/web/main/data/web-services) - European statistics.
