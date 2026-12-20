@@ -240,6 +240,7 @@ Genuinely free. Several are better than paid equivalents.
 - [OpenStreetMap](https://wiki.openstreetmap.org/wiki/Overpass_API) - Points of interest and infrastructure.
 - [World Bank Open Data](https://data.worldbank.org/) - Global development indicators.
 - [Eurostat](https://ec.europa.eu/eurostat/web/main/data/web-services) - European statistics.
+- [PautaDesk](https://pautadesk.xyz/p2p-premium/) - **Free.** Free daily USDT P2P premium by Latin American country.
 
 ---
 
