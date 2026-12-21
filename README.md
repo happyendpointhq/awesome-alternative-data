@@ -172,6 +172,7 @@ growth that is not there.
 
 - [RavenPack](https://www.ravenpack.com/) - News analytics and sentiment, long established in systematic strategies.
 - [Brandwatch](https://www.brandwatch.com/) - Social listening.
+- [B2B Influencers](https://b2binfluencer.marketing/data/) - **Free with attribution.** Monthly counts of brand appearances in creator content, newsletters and podcasts. The public API flags partial months. Counts include affiliate mentions and unpaid partnerships, so they cannot measure ad spend.
 - [StockTwits API](https://api.stocktwits.com/developers/docs) - Retail investor sentiment, free tier available.
 - [Reddit API](https://www.reddit.com/dev/api/) - Retail sentiment. Terms and pricing changed substantially in 2023; check current commercial terms.
 - [GDELT Project](https://www.gdeltproject.org/) - **Free.** Global news events, tone, and themes, updated every fifteen minutes. Extraordinary value for zero cost, and consistently underused.
