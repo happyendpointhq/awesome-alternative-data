@@ -211,6 +211,7 @@ real diligence on consent chains here, not just on data quality.
 - [FlightAware](https://www.flightaware.com/commercial/aeroapi/) - Flight tracking.
 - [UN Comtrade](https://comtradeplus.un.org/) - **Free.** Official international trade statistics.
 - [US Census Trade Data](https://www.census.gov/foreign-trade/data/) - **Free.** US import and export statistics.
+- [Middle Corridor truck freight estimates](https://github.com/ultratechai/middle-corridor-truck-routes) - **Free.** CSV/JSON (CC BY 4.0): distance, border crossings, transit days and indicative EUR price ranges for 23 road routes across the Caucasus, Türkiye and Central Asia. Planning estimates, not quotes; updated when the model changes, no history.
 
 ---
 
