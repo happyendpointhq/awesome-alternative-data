@@ -222,6 +222,7 @@ real diligence on consent chains here, not just on data quality.
 - [Climate TRACE](https://climatetrace.org/) - **Free.** Independent greenhouse gas emissions inventory by facility, built substantially from satellite data.
 - [CDP](https://www.cdp.net/en/data) - Corporate environmental disclosure.
 - [Copernicus Climate Data Store](https://cds.climate.copernicus.eu/) - **Free.** Climate reanalysis and projections.
+- [GribStream](https://gribstream.com/) - Current and archived weather forecasts for comparing revisions to wind, sunlight and temperature forecasts for the same delivery hour. US HRRR history starts in July 2014 and global GFS in March 2021. The `asOf` filter uses model initialization time, so allow for publication delay in backtests. Forecast queries require an API token. **Free tier** of 1,200 credits per day, with Pro at $9.90/month.
 
 ---
 
